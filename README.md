@@ -13,7 +13,7 @@ A simple and playful to-do list made with just HTML, CSS, and JavaScript. Add ta
 
 ---
 
-## 🛠 Tech Used
+## Tech Used
 - HTML5
 - CSS3
 - JavaScript
